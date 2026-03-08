@@ -1,0 +1,47 @@
+<section class="py-16">
+
+<h2 class="text-center text-3xl font-bold mb-10">
+Our Services
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">AC Installation & Repair</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Geyser / Heater Service</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Water RO Maintenance</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Lighting & Wiring</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Inverter / Battery Setup</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">CCTV Installation</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Washing Machine Repair</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Fridge Repair</h3>
+</div>
+
+<div class="p-6 bg-white shadow rounded-lg">
+<h3 class="font-bold text-xl">Kitchen Chimney Cleaning</h3>
+</div>
+
+</div>
+
+</section>
